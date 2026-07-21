@@ -1,0 +1,10 @@
+# Core web framework
+flask
+gunicorn
+
+# ML / data stack (must be compatible with the versions used to train
+# model.pkl / scaler.pkl in the notebook)
+numpy
+pandas
+scikit-learn
+joblib
